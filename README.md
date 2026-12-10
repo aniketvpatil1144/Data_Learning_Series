@@ -1,0 +1,61 @@
+# Data Learning Series
+
+Free, practical learning material for anyone who wants to start or grow a career in data – **Data Analyst, Business Analyst, Data Engineer or Data Scientist**.
+
+Each file goes from the basics to advanced, senior-level topics. You get simple explanations, real examples, diagrams, charts, code you can copy and run, a quick quiz and interview questions with answers.
+
+Created by **Aniket Patil**, Senior Data Analyst.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-aniket--v--patil-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aniket-v-patil)
+[![GitHub](https://img.shields.io/badge/GitHub-aniketvpatil1144-181717?logo=github&logoColor=white)](https://github.com/aniketvpatil1144)
+
+---
+
+## What's inside
+
+| # | File | What you will learn |
+|---|---|---|
+| 1 | [SQL for Data Analysis](SQL_for_Data_Analysis.pdf) | SELECT to window functions, joins, CTEs, performance, real analytics problems, case studies across industries |
+| 2 | [Excel for Data Analysis](Excel_for_Data_Analysis.pdf) | Formulas, XLOOKUP, dynamic arrays, PivotTables, Power Query, what-if analysis, dashboards, automation |
+| 3 | [Power BI for Data Analysis](Power_BI_for_Data_Analysis.pdf) | Power Query, data modeling, DAX, CALCULATE, time intelligence, report design, security (RLS), performance |
+| 4 | [Python for Data](Python_for_Data.pdf) | Python basics, NumPy, pandas, Matplotlib, Seaborn – with real outputs and charts – and an end-to-end EDA |
+| 5 | [Statistics for Data Analysis](Statistics_for_Data_Analysis.pdf) | Descriptive statistics, probability, distributions, confidence intervals, hypothesis tests, regression, A/B testing – with step-by-step calculations |
+| 6 | [Data Engineering](Data_Engineering.pdf) | Architecture, modeling, ETL/ELT, dbt, Spark, Airflow, Kafka, cloud platforms (Snowflake, BigQuery, Databricks, Fabric), data quality, a hands-on project |
+| 7 | [Data Science and Machine Learning](Data_Science_and_ML.pdf) | Regression, classification, validation, clustering, forecasting, NLP basics, MLOps – with real model results |
+| 8 | [Business Analysis](Business_Analysis.pdf) | Requirements, user stories, stakeholders, process modeling, SWOT, 5 Whys, prioritisation, Agile, UAT |
+| 9 | [Gen AI for Data Professionals](Gen_AI_for_Data_Professionals.pdf) | How LLMs work, prompting, AI for SQL/Power BI/Excel/Python, RAG, agents, MCP, responsible AI |
+
+## Suggested learning paths
+
+| Goal | Read in this order |
+|---|---|
+| **Data Analyst** | Excel → SQL → Power BI → Statistics → Python → Gen AI |
+| **Business Analyst** | Business Analysis → Excel → SQL → Power BI → Gen AI |
+| **Data Engineer** | SQL → Python → Data Engineering → Gen AI |
+| **Data Scientist** | Python → Statistics → SQL → Data Science and ML → Gen AI |
+
+## How each file is organised
+
+- **Clickable contents** on the first page – jump to any topic, and use "↑ Contents" to come back.
+- **Levels** from beginner to advanced, so you always know where you are.
+- **"In simple words" boxes** that explain each big idea in plain language.
+- **Code and formulas** in colour, ready to copy.
+- **Diagrams and charts** that show how things work.
+- **Quick quiz** at the end – click "Check answer" to see the answer.
+- **Interview questions and answers** for job preparation.
+
+## How to use
+
+1. Click any file name in the table above to open it on GitHub, or use the **Download** button to save it.
+2. Practise every example yourself – in MySQL, Excel, Power BI or Jupyter.
+3. Take the quiz at the end of each file before moving on.
+
+## Share and feedback
+
+These files are free to read, download and share for learning. If they help you, please ⭐ **star this repository** and share it with friends who are learning data.
+
+Found a mistake or want a new topic? Open an **Issue** in this repository or message me on [LinkedIn](https://www.linkedin.com/in/aniket-v-patil).
+
+---
+
+© Aniket Patil. Free for personal learning and teaching with credit. Please do not sell these files.
