@@ -33,6 +33,12 @@ Short, visual revision notes – one topic per page, with an example on every pa
 |---|---|---|
 | [SQL Notes](Quick_Notes/SQL_Notes_Aniket_Patil.pdf) | 58 | SELECT to window functions, joins, CTEs, NULLs, indexes, ACID, normalization, 6 real interview problems (top N per group, 2nd highest salary, MoM growth, repeat customers, duplicates, streaks), cheat sheets and 50+ interview questions with queries and results |
 | [Power BI Notes](Quick_Notes/Power_BI_Notes_Aniket_Patil.pdf) | 35 | Power Query cleaning, star schema, relationships, date table, DAX (CALCULATE, filter context, SUMX, time intelligence, RANKX), visuals and design, RLS, performance, a mini project, cheat sheets and 21 interview questions |
+| [Excel Notes](Quick_Notes/Excel_Notes_Aniket_Patil.pdf) | 28 | References, cleaning, SUMIFS, XLOOKUP, FILTER/UNIQUE, LET & LAMBDA, PivotTables, charts, conditional formatting, Power Query, Power Pivot & DAX, what-if, dashboard project, interview questions |
+| [Python Notes](Quick_Notes/Python_Notes_Aniket_Patil.pdf) | 32 | Types, strings, loops, lists/dicts/sets, comprehensions, functions, files, errors, dates, OOP, generators, regex, APIs, SQL from Python, mini project, interview questions – all outputs from real runs |
+| [NumPy, pandas, Matplotlib & Seaborn Notes](Quick_Notes/Python_Data_Libraries_Notes_Aniket_Patil.pdf) | 29 | Arrays, DataFrames, cleaning, groupby, merge, pivot, time series, window functions, charts with real outputs, an EDA project |
+| [PySpark Notes](Quick_Notes/PySpark_Notes_Aniket_Patil.pdf) | 26 | Spark architecture, DataFrames, joins, window functions, Spark SQL, lazy evaluation, partitions, tuning, Delta Lake, a bronze-silver-gold pipeline – outputs from a real Spark session |
+| [AWS for Data Notes](Quick_Notes/AWS_for_Data_Notes_Aniket_Patil.pdf) | 26 | S3 data lake, IAM, Glue, Athena, Redshift, Lambda, streaming, orchestration, security, costs, batch and real-time architecture diagrams, for analysts and engineers |
+| [Gen AI Notes](Quick_Notes/Gen_AI_Notes_Aniket_Patil.pdf) | 25 | How LLMs work, prompting, AI for SQL / Excel / Power BI / Python, APIs, structured output, embeddings, RAG, agents & MCP, evaluation, cost, responsible AI |
 
 ## Suggested learning paths
 
