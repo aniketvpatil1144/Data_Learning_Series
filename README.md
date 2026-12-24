@@ -25,6 +25,15 @@ Created by **Aniket Patil**, Senior Data Analyst.
 | 8 | [Business Analysis](Business_Analysis.pdf) | Requirements, user stories, stakeholders, process modeling, SWOT, 5 Whys, prioritisation, Agile, UAT |
 | 9 | [Gen AI for Data Professionals](Gen_AI_for_Data_Professionals.pdf) | How LLMs work, prompting, AI for SQL/Power BI/Excel/Python, RAG, agents, MCP, responsible AI |
 
+## Quick notes
+
+Short, visual revision notes – one topic per page, with an example on every page, clickable contents, cheat sheets and interview questions. Use them to revise before an interview, or after you finish the full guide above.
+
+| File | Pages | What's inside |
+|---|---|---|
+| [SQL Notes](Quick_Notes/SQL_Notes_Aniket_Patil.pdf) | 58 | SELECT to window functions, joins, CTEs, NULLs, indexes, ACID, normalization, 6 real interview problems (top N per group, 2nd highest salary, MoM growth, repeat customers, duplicates, streaks), cheat sheets and 50+ interview questions with queries and results |
+| [Power BI Notes](Quick_Notes/Power_BI_Notes_Aniket_Patil.pdf) | 35 | Power Query cleaning, star schema, relationships, date table, DAX (CALCULATE, filter context, SUMX, time intelligence, RANKX), visuals and design, RLS, performance, a mini project, cheat sheets and 21 interview questions |
+
 ## Suggested learning paths
 
 | Goal | Read in this order |
