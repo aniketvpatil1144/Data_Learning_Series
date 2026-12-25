@@ -8,6 +8,7 @@ Created by **Aniket Patil**, Senior Data Analyst.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-aniket--v--patil-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aniket-v-patil)
 [![GitHub](https://img.shields.io/badge/GitHub-aniketvpatil1144-181717?logo=github&logoColor=white)](https://github.com/aniketvpatil1144)
+[![Portfolio](https://img.shields.io/badge/Portfolio-aniketvpatil1144.github.io-ffc21a?logo=googlechrome&logoColor=black)](https://aniketvpatil1144.github.io/)
 
 ---
 
@@ -28,6 +29,12 @@ Created by **Aniket Patil**, Senior Data Analyst.
 ## Quick notes
 
 Short, visual revision notes – one topic per page, with an example on every page, clickable contents, cheat sheets and interview questions. Use them to revise before an interview, or after you finish the full guide above.
+
+> 👁 **Preview every page in your browser, then download:** [open the Notes section on my portfolio →](https://aniketvpatil1144.github.io/#notes)
+>
+> Flip through any file page by page, zoom in, filter by topic (Analyst basics, Python, Data engineering, AI) and download the PDF in one click.
+
+[![Preview the notes on my portfolio](https://img.shields.io/badge/%F0%9F%91%81%20Preview%20%26%20download-all%208%20notes-ffc21a?style=for-the-badge)](https://aniketvpatil1144.github.io/#notes)
 
 | File | Pages | What's inside |
 |---|---|---|
