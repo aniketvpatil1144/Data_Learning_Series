@@ -34,7 +34,7 @@ Short, visual revision notes – one topic per page, with an example on every pa
 >
 > Flip through any file page by page, zoom in, filter by topic (Analyst basics, Python, Data engineering, AI) and download the PDF in one click.
 
-[![Preview the notes on my portfolio](https://img.shields.io/badge/%F0%9F%91%81%20Preview%20%26%20download-all%208%20notes-ffc21a?style=for-the-badge)](https://aniketvpatil1144.github.io/#notes)
+[![Preview the notes on my portfolio](https://img.shields.io/badge/%F0%9F%91%81%20Preview%20%26%20download-all%209%20notes-ffc21a?style=for-the-badge)](https://aniketvpatil1144.github.io/#notes)
 
 | File | Pages | What's inside |
 |---|---|---|
@@ -46,6 +46,7 @@ Short, visual revision notes – one topic per page, with an example on every pa
 | [PySpark Notes](Quick_Notes/PySpark_Notes_Aniket_Patil.pdf) | 26 | Spark architecture, DataFrames, joins, window functions, Spark SQL, lazy evaluation, partitions, tuning, Delta Lake, a bronze-silver-gold pipeline – outputs from a real Spark session |
 | [AWS for Data Notes](Quick_Notes/AWS_for_Data_Notes_Aniket_Patil.pdf) | 26 | S3 data lake, IAM, Glue, Athena, Redshift, Lambda, streaming, orchestration, security, costs, batch and real-time architecture diagrams, for analysts and engineers |
 | [Gen AI Notes](Quick_Notes/Gen_AI_Notes_Aniket_Patil.pdf) | 25 | How LLMs work, prompting, AI for SQL / Excel / Power BI / Python, APIs, structured output, embeddings, RAG, agents & MCP, evaluation, cost, responsible AI |
+| [Supply Chain Analytics Notes](Quick_Notes/Supply_Chain_Analytics_Notes_Aniket_Patil.pdf) | 28 | Demand forecasting and accuracy (MAPE, WAPE, bias), ABC-XYZ, EOQ, safety stock, reorder points, inventory KPIs, supplier OTIF, bullwhip, warehouse and transport analytics, linear programming, SQL, Power BI, S&OP, a mini case and interview questions – all outputs from real runs |
 
 ## Suggested learning paths
 
