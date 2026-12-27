@@ -32,7 +32,7 @@ Short, visual revision notes – one topic per page, with an example on every pa
 
 > 👁 **Preview every page in your browser, then download:** [open the Notes section on my portfolio →](https://aniketvpatil1144.github.io/#notes)
 >
-> Flip through any file page by page, zoom in, filter by topic (Analyst basics, Python, Data engineering, AI) and download the PDF in one click.
+> Flip through any file page by page, zoom in, filter by role (Data Analyst, Data Engineer, Data Science) and download the PDF in one click.
 
 [![Preview the notes on my portfolio](https://img.shields.io/badge/%F0%9F%91%81%20Preview%20%26%20download-all%2020%20notes-ffc21a?style=for-the-badge)](https://aniketvpatil1144.github.io/#notes)
 
