@@ -34,10 +34,13 @@ Short, visual revision notes – one topic per page, with an example on every pa
 >
 > Flip through any file page by page, zoom in, filter by topic (Analyst basics, Python, Data engineering, AI) and download the PDF in one click.
 
-[![Preview the notes on my portfolio](https://img.shields.io/badge/%F0%9F%91%81%20Preview%20%26%20download-all%2017%20notes-ffc21a?style=for-the-badge)](https://aniketvpatil1144.github.io/#notes)
+[![Preview the notes on my portfolio](https://img.shields.io/badge/%F0%9F%91%81%20Preview%20%26%20download-all%2020%20notes-ffc21a?style=for-the-badge)](https://aniketvpatil1144.github.io/#notes)
 
 | File | Pages | What's inside |
 |---|---|---|
+| [Data Analytics Foundations Notes](Quick_Notes/Data_Analytics_Foundations_Notes_Aniket_Patil.pdf) | 26 | Types of analytics, the analytics lifecycle, roles and skills, data types and sources, warehouses and ETL, asking good questions, problem solving, thinking with numbers, biases, the toolkit, EDA, core techniques, KPIs, visualisation, communicating results, documentation, ethics, portfolio and interviews |
+| [Data Cleaning and Data Quality Notes](Quick_Notes/Data_Cleaning_and_Data_Quality_Notes_Aniket_Patil.pdf) | 24 | One real messy dataset cleaned step by step: profiling, duplicates, types, dates and time zones, text and categories, missing values, business rules, outliers, reshaping, join checks, a reusable pipeline, validation tests, SQL and Power Query cleaning, quality dimensions, prevention |
+| [Data Modeling for Analysts Notes](Quick_Notes/Data_Modeling_for_Analysts_Notes_Aniket_Patil.pdf) | 25 | Keys and cardinality, normalisation, star schema, grain, fact and dimension types, additive vs semi-additive measures, date dimension, surrogate keys, SCD Type 1/2, bridge tables, combining facts, One Big Table, step-by-step design, Power BI and dbt modeling, tests |
 | [SQL Notes](Quick_Notes/SQL_Notes_Aniket_Patil.pdf) | 58 | SELECT to window functions, joins, CTEs, NULLs, indexes, ACID, normalization, 6 real interview problems (top N per group, 2nd highest salary, MoM growth, repeat customers, duplicates, streaks), cheat sheets and 50+ interview questions with queries and results |
 | [Power BI Notes](Quick_Notes/Power_BI_Notes_Aniket_Patil.pdf) | 35 | Power Query cleaning, star schema, relationships, date table, DAX (CALCULATE, filter context, SUMX, time intelligence, RANKX), visuals and design, RLS, performance, a mini project, cheat sheets and 21 interview questions |
 | [Excel Notes](Quick_Notes/Excel_Notes_Aniket_Patil.pdf) | 28 | References, cleaning, SUMIFS, XLOOKUP, FILTER/UNIQUE, LET & LAMBDA, PivotTables, charts, conditional formatting, Power Query, Power Pivot & DAX, what-if, dashboard project, interview questions |
@@ -60,7 +63,7 @@ Short, visual revision notes – one topic per page, with an example on every pa
 
 | Goal | Read in this order |
 |---|---|
-| **Data Analyst** | Excel → SQL → Power BI → Statistics → Python → Gen AI |
+| **Data Analyst** | Foundations → Excel → SQL → Power BI → Statistics → Python → Gen AI |
 | **Business Analyst** | Business Analysis → Excel → SQL → Power BI → Gen AI |
 | **Data Engineer** | SQL → Python → Data Engineering → Gen AI |
 | **Data Scientist** | Python → Statistics → SQL → Data Science and ML → Gen AI |
