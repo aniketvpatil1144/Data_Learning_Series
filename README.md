@@ -34,7 +34,7 @@ Short, visual revision notes – one topic per page, with an example on every pa
 >
 > Flip through any file page by page, zoom in, filter by topic (Analyst basics, Python, Data engineering, AI) and download the PDF in one click.
 
-[![Preview the notes on my portfolio](https://img.shields.io/badge/%F0%9F%91%81%20Preview%20%26%20download-all%209%20notes-ffc21a?style=for-the-badge)](https://aniketvpatil1144.github.io/#notes)
+[![Preview the notes on my portfolio](https://img.shields.io/badge/%F0%9F%91%81%20Preview%20%26%20download-all%2017%20notes-ffc21a?style=for-the-badge)](https://aniketvpatil1144.github.io/#notes)
 
 | File | Pages | What's inside |
 |---|---|---|
@@ -47,6 +47,14 @@ Short, visual revision notes – one topic per page, with an example on every pa
 | [AWS for Data Notes](Quick_Notes/AWS_for_Data_Notes_Aniket_Patil.pdf) | 26 | S3 data lake, IAM, Glue, Athena, Redshift, Lambda, streaming, orchestration, security, costs, batch and real-time architecture diagrams, for analysts and engineers |
 | [Gen AI Notes](Quick_Notes/Gen_AI_Notes_Aniket_Patil.pdf) | 25 | How LLMs work, prompting, AI for SQL / Excel / Power BI / Python, APIs, structured output, embeddings, RAG, agents & MCP, evaluation, cost, responsible AI |
 | [Supply Chain Analytics Notes](Quick_Notes/Supply_Chain_Analytics_Notes_Aniket_Patil.pdf) | 28 | Demand forecasting and accuracy (MAPE, WAPE, bias), ABC-XYZ, EOQ, safety stock, reorder points, inventory KPIs, supplier OTIF, bullwhip, warehouse and transport analytics, linear programming, SQL, Power BI, S&OP, a mini case and interview questions – all outputs from real runs |
+| [Statistics for Data Analysts Notes](Quick_Notes/Statistics_for_Data_Analysts_Notes_Aniket_Patil.pdf) | 36 | Data types, sampling, descriptive stats, outliers, correlation, probability and Bayes, distributions, CLT, confidence intervals, hypothesis tests, power, t-tests, chi-square, ANOVA, non-parametric tests, multiple testing, linear and logistic regression, A/B testing, time series – all outputs from real runs |
+| [Advanced DAX and Power BI Performance Notes](Quick_Notes/Advanced_DAX_and_Power_BI_Performance_Notes_Aniket_Patil.pdf) | 25 | Formula vs storage engine, contexts, CALCULATE and context transition, iterators, advanced time intelligence, semi-additive measures, window functions, calculation groups, field parameters, DAX Studio, storage modes, query folding, incremental refresh, RLS, deployment |
+| [Data Storytelling and Dashboard Design Notes](Quick_Notes/Data_Storytelling_and_Dashboard_Design_Notes_Aniket_Patil.pdf) | 24 | Audience, the big idea, choosing charts, real before/after redesigns, decluttering, colour, action titles, story structure, one-pagers, dashboard layout, KPI cards, accessibility, presenting to leaders |
+| [Microsoft Fabric Notes](Quick_Notes/Microsoft_Fabric_Notes_Aniket_Patil.pdf) | 24 | OneLake, lakehouse vs warehouse, Delta tables, pipelines and Dataflow Gen2, medallion architecture, Direct Lake, Real-Time Intelligence, Copilot, capacities and licensing, security, Git and CI/CD, DP-600 exam guide |
+| [Cloud Data Warehouse Notes – Snowflake and BigQuery](Quick_Notes/Cloud_Data_Warehouse_Notes_Snowflake_BigQuery_Aniket_Patil.pdf) | 25 | Architecture, virtual warehouses and credits, BigQuery slots and per-TiB pricing, loading, time travel, partitioning and clustering, JSON and nested data, SQL differences, QUALIFY, dbt, security, cost control |
+| [Product and Business Metrics Notes](Quick_Notes/Product_and_Business_Metrics_Notes_Aniket_Patil.pdf) | 24 | North Star, metric trees, AARRR, CAC, activation, funnels, cohort retention, churn, engagement, unit economics, LTV:CAC, MRR/NRR, marketplace and industry metrics, metric design, Simpson's paradox |
+| [Analytics Case Studies and Guesstimates Notes](Quick_Notes/Analytics_Case_Studies_and_Guesstimates_Notes_Aniket_Patil.pdf) | 25 | Case framework, MECE issue trees, metric-drop and growth cases, launch and pricing cases, A/B test design and readout, market sizing and guesstimates with worked numbers, SQL and take-home rounds |
+| [Analytics Leadership Notes](Quick_Notes/Analytics_Leadership_Notes_Aniket_Patil.pdf) | 23 | Senior to lead, stakeholders, scoping, prioritisation (RICE), saying no, roadmaps, one source of truth, data quality, self-serve, team models, hiring, onboarding, reviews, feedback, capacity, influence, measuring impact |
 
 ## Suggested learning paths
 
