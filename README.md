@@ -1,5 +1,14 @@
 # Data Learning Series
 
+> [!IMPORTANT]
+> **The notes have moved and grown to 84 notes (1,362 pages), with updated files and clickable links.** Find the latest versions here:
+> - 📊 [Data Analyst Series](https://github.com/aniketvpatil1144/Data_Analyst_Series) – SQL, Excel, Power BI, Python, Gen AI and more
+> - 🛠️ [Data Engineering Series](https://github.com/aniketvpatil1144/Data_Engineering_Series) – PySpark, AWS, Databricks, dbt, Airflow and more
+> - 🤖 [Data Science Series](https://github.com/aniketvpatil1144/Data_Science_Series) – statistics, ML, NLP, LLMs, Python data libraries and more
+> - 🌐 Or preview and download them all on my [portfolio](https://aniketvpatil1144.github.io)
+>
+> The files below are older copies and are no longer updated.
+
 Free, practical learning material for anyone who wants to start or grow a career in data – **Data Analyst, Business Analyst, Data Engineer or Data Scientist**.
 
 Each file goes from the basics to advanced, senior-level topics. You get simple explanations, real examples, diagrams, charts, code you can copy and run, a quick quiz and interview questions with answers.
